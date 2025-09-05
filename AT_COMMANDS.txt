@@ -1,0 +1,6 @@
+This contains example of AT commands directed towards the LoraWAN e5 mini boards.
+Connect to them via serial with a baud rate of 9600.
+
+AT -> returns OK; is a test message
+AT+MODE=TEST -> puts the module in "test" mode, or specifically point to point communication.
+AT+MSG="data to send" -> Unclear whether or not this works yet. I get an error at the moment.

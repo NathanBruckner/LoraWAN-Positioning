@@ -1,0 +1,5 @@
+This file contains the links for helpful information.
+
+----Help with AT commands---
+https://wiki.seeedstudio.com/LoRa_E5_mini/
+
